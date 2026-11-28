@@ -19,12 +19,12 @@
 <p>Infinite Alarm ("the app") respects your privacy.</p>
 
 <h2>Data Collection</h2>
-<p>The app does not collect any data, including personal information.</p>
+<p>The developer of the app does not collect any data, including personal information. However, the map used by the location alarm feature relies on external map services, so the information described below is sent to Apple and Google.</p>
 <ul>
   <li>Alarm settings (time, interval, count, labels, etc.) are stored only on your device.</li>
   <li>Imported custom sound files are stored only on your device.</li>
-  <li>No data is ever sent to external servers.</li>
-  <li>No analytics tools or advertising SDKs are used.</li>
+  <li>No data is sent to any server operated by the developer.</li>
+  <li>The app itself uses no analytics tools or advertising SDKs (for data collected by the Google Maps SDK used to display the map, see "Map Services").</li>
 </ul>
 
 <h2>Alarm Permission</h2>
@@ -33,9 +33,16 @@
 <h2>Location</h2>
 <p>If you use the location alarm feature, the app requests location permission (While Using the App). Location data is used only to determine, on your device, whether you have approached the place you chose.</p>
 <ul>
-  <li>Location is collected only while a location alarm is tracking (up to one hour after it starts), including in the background.</li>
-  <li>Location data is processed only on your device; it is never stored or sent anywhere. The coordinates of the place you chose are stored only on your device.</li>
-  <li>Map display and place search use Apple's map services (MapKit). Your search terms, and the coordinates of the point you choose on the map (to look up its name or address), are sent to Apple.</li>
+  <li>Location is collected only while a location alarm is tracking (up to three hours after it starts), including in the background.</li>
+  <li>Whether you have approached the place is determined on your device. The app never stores your location or sends it to any server operated by the developer. The coordinates of the place you chose are stored only on your device.</li>
+  <li>The map for choosing a place shows your current location. Because the map is displayed with the Google Maps SDK, see the next section for the information that is sent.</li>
+</ul>
+
+<h2>Map Services</h2>
+<p>The screen for choosing a location alarm's place uses the following external services. Each company handles information according to its own privacy policy.</p>
+<ul>
+  <li><strong>Google Maps (map display)</strong>: The map is displayed with the Google Maps SDK for iOS. When you view or move the map, information needed to load map data, such as the area being displayed, is sent to Google. The SDK also collects crash data, performance data, map interaction data, and device IDs to analyze and improve its service (not used for tracking). See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://maps.google.com/help/terms_maps/">Google Maps/Google Earth Additional Terms of Service</a>.</li>
+  <li><strong>Apple MapKit (place search and place names)</strong>: Searching for stations and addresses, and looking up the name or address of a point you tap on the map, use Apple's map services. Your search terms and the coordinates of the tapped point are sent to Apple.</li>
 </ul>
 
 <h2>Notifications</h2>
@@ -47,7 +54,7 @@
 <h2>Contact</h2>
 <p>For questions about this policy, please contact us via <a href="https://github.com/eycjur/infinite-alarm-pages/issues">GitHub Issues</a>.</p>
 
-<p>Effective date: August 8, 2026<br>Last updated: August 28, 2026 (added Location and Notifications sections)</p>
+<p>Effective date: August 8, 2026<br>Last updated: October 11, 2026 (added Map Services section; updated location tracking duration)</p>
 
 <p><a href="index.html">← Back to top</a></p>
 <footer>© 2026 Infinite Alarm</footer>
